@@ -8,12 +8,15 @@
 - Duration: approximately 3 hours, or two shorter practicals at the MCMC–GP bridge
 - Review status: executable candidate; licensing recorded; publication pending
 
-One synthetic smart-greenhouse case carries learners from Monte Carlo risk
-estimation through Metropolis–Hastings, Gibbs sampling, chain diagnostics,
-Gaussian-process regression, GP temporal forecasting, and Bayesian
-optimisation. Each method adds evidence to the same decision ledger.
+One synthetic Airport arrivals case carries learners from Monte Carlo risk
+estimation through Metropolis–Hastings, Gibbs sampling, chain diagnostics, and
+a predictive capacity decision, using the same Poisson model, threshold (110)
+and teaching posteriors as lecture M07 Sections 1–3. As in the lecture, the
+lab then switches to a synthetic smart-greenhouse case for Gaussian-process
+regression, GP temporal forecasting, and Bayesian optimisation. Each method
+adds evidence to the same decision ledger.
 
-Prerequisites are random variables, Normal distributions, conditional
+Prerequisites are random variables, Poisson and Normal distributions, conditional
 probability, means and variances, basic Python/NumPy, and reading a line chart.
 The guided path uses deterministic synthetic data and requires no download.
 
