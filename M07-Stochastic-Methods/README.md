@@ -10,8 +10,11 @@
 
 One synthetic Airport arrivals case carries learners from Monte Carlo risk
 estimation through Metropolis–Hastings, Gibbs sampling, chain diagnostics, and
-a predictive capacity decision, using the same Poisson model, threshold (110)
-and teaching posteriors as lecture M07 Sections 1–3. As in the lecture, the
+a predictive capacity decision, using the same Poisson model, threshold
+(11,000 trips) and teaching posteriors as lecture M07 Sections 1–3. An optional
+extension fits synthetic weekday and weekend rates with a two-dimensional
+Metropolis sampler, checks it against a grid and runs a posterior predictive
+check. As in the lecture, the
 lab then switches to a synthetic smart-greenhouse case for Gaussian-process
 regression, GP temporal forecasting, and Bayesian optimisation. Each method
 adds evidence to the same decision ledger.
