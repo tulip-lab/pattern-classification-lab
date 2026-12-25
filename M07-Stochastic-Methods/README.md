@@ -6,7 +6,7 @@
 - [Open in Google Colab](https://colab.research.google.com/github/tulip-lab/pattern-classification-lab/blob/develop/M07-Stochastic-Methods/M07A-Stochastic-Methods-from-Simulation-to-Decision.ipynb)
 - Alignment: CLO2, CLO3
 - Duration: approximately 3 hours, or two shorter practicals at the MCMC–GP bridge
-- Reproduction: run from the setup cell with NumPy and Matplotlib. The cells tagged `weekly-replay` reproduce the weekly experiment independently of §§1–5.
+- Reproduction: run from the setup cell with NumPy and Matplotlib. The six `weekly-replay` cells reproduce the weekly experiment independently of §§1–5. The optional §10 uses scikit-learn and the setup and §6 helpers.
 
 One synthetic airport connects two decisions. In §§1–5 estimate overload risk,
 compare independent draws with Metropolis chains and decide whether to add
@@ -18,9 +18,14 @@ starts and five additional evaluations. Record trial four and the best
 tested plan before checking the full grid and a fresh simulation batch.
 Compare the first trial to reach each recommendation with mean grid gaps
 over 100 matched starts. Report the paired cost difference and its MCSE.
+Contrast the original start with the selected (12, 43, 98) counterexample.
+Skip the §7 extension for a quick run or use its 2,000 cached-grid replays
+to examine paired uncertainty at 100, 500 and 2,000 starts.
 
 The optional exercises cover weekday effects, forecasting queue times (§8)
-and transferring the decision process to hospital planning (§9). Retain
+and transferring the decision process to hospital planning (§9). In §10 tune an SVM
+on synthetic data. Keep the same validation folds across 20 trials and
+evaluate the locked model once on the test set. Retain
 the seed, uncertainty estimates, diagnostic plots, trial history, decisions
 and limitations in your evidence ledger.
 
