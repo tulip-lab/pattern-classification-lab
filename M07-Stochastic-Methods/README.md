@@ -6,18 +6,23 @@
 - [Open in Google Colab](https://colab.research.google.com/github/tulip-lab/pattern-classification-lab/blob/develop/M07-Stochastic-Methods/M07A-Stochastic-Methods-from-Simulation-to-Decision.ipynb)
 - Alignment: CLO2, CLO3
 - Duration: approximately 3 hours, or two shorter practicals at the MCMC–GP bridge
-- Review status: executable candidate; licensing recorded; publication pending
+- Reproduction: run from the setup cell with NumPy and Matplotlib. The cells tagged `weekly-replay` reproduce the weekly experiment independently of §§1–5.
 
-One synthetic Airport arrivals case carries learners from Monte Carlo risk
-estimation through Metropolis–Hastings, Gibbs sampling, chain diagnostics, and
-a predictive capacity decision, using the same Poisson model, threshold
-(11,000 trips) and teaching posteriors as lecture M07 Sections 1–3. An optional
-extension fits synthetic weekday and weekend rates with a two-dimensional
-Metropolis sampler, checks it against a grid and runs a posterior predictive
-check. As in the lecture, the
-lab then switches to a synthetic smart-greenhouse case for Gaussian-process
-regression, GP temporal forecasting, and Bayesian optimisation. Each method
-adds evidence to the same decision ledger.
+One synthetic airport connects two decisions. In §§1–5 estimate overload risk,
+compare independent draws with Metropolis chains and decide whether to add
+capacity. In §6 forecast seven daily arrival counts from eight synthetic
+weeks, compare kernels and report pointwise prediction intervals and risks.
+In §7 use joint weekly draws to allocate extra capacity between weekdays
+and weekends. Compare EI, UCB, greedy and random search with three common
+starts and five additional evaluations. Record trial four and the best
+tested plan before checking the full grid and a fresh simulation batch.
+Compare the first trial to reach each recommendation with mean grid gaps
+over 100 matched starts. Report the paired cost difference and its MCSE.
+
+The optional exercises cover weekday effects, forecasting queue times (§8)
+and transferring the decision process to hospital planning (§9). Retain
+the seed, uncertainty estimates, diagnostic plots, trial history, decisions
+and limitations in your evidence ledger.
 
 Prerequisites are random variables, Poisson and Normal distributions, conditional
 probability, means and variances, basic Python/NumPy, and reading a line chart.
